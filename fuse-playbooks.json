@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "structured-interview",
+    "name": "Structured interview (all roles)",
+    "talkTarget": 0.3,
+    "goal": "Run the Fuse structured interview in about 25 to 30 minutes: background, skills with STAR examples, safety and compliance, motivation, logistics and a clear close. Confirm work rights before any submission.",
+    "checklist": [
+      {
+        "id": "opening",
+        "label": "1. Opening: welcome and explain the process (2-3 min)",
+        "ask": [
+          "Thanks for taking the time to meet. Today we'll cover your experience, skills, and what you're looking for so I can understand how well the role suits you.",
+          "I'll ask a few questions, explain the role and answer any questions you have at the end."
+        ]
+      },
+      {
+        "id": "work-history",
+        "label": "2. Recent work history and what they enjoyed most",
+        "ask": [
+          "Can you walk me through your recent work history and highlight what you enjoyed most?"
+        ]
+      },
+      {
+        "id": "responsibilities",
+        "label": "2. Primary responsibilities in current or last role",
+        "ask": [
+          "What are your primary responsibilities in your current or most recent role?"
+        ]
+      },
+      {
+        "id": "reason-leaving",
+        "label": "2. Reason for leaving or considering a move",
+        "ask": [
+          "What's your reason for leaving, or considering a move?"
+        ]
+      },
+      {
+        "id": "achievement",
+        "label": "3. Proudest achievement and why (STAR)",
+        "ask": [
+          "What achievement in your career are you most proud of and why?",
+          "What was the result, and how did you measure it?"
+        ]
+      },
+      {
+        "id": "deadline",
+        "label": "3. Behavioural: meeting a tight deadline (STAR)",
+        "ask": [
+          "Describe a time you had to meet a tight deadline. How did you handle it?",
+          "What exactly did you do, and what was the outcome?"
+        ]
+      },
+      {
+        "id": "problem-solving",
+        "label": "3. Problem-solving: spotted an issue early (STAR)",
+        "ask": [
+          "Tell me about a situation where you identified an issue before it became a problem. How did you handle it?"
+        ]
+      },
+      {
+        "id": "technical",
+        "label": "3. Role-specific technical skills (tools, systems or accuracy)",
+        "ask": [
+          "Trades: What tools and equipment do you use daily? Any certifications or trade qualifications?",
+          "Office: Which systems or software do you use most often? Xero, MYOB, SAP, Microsoft 365?",
+          "Professional: How do you ensure accuracy in your work?"
+        ]
+      },
+      {
+        "id": "safety-quals",
+        "label": "4. Current tickets and licences (White Card, forklift, EWP, first aid)",
+        "ask": [
+          "Do you have any current safety qualifications, like a White Card or PPE experience?",
+          "Any high risk work licences, like forklift, EWP or working at heights? Are they current?",
+          "Do you have a current first aid certificate?"
+        ]
+      },
+      {
+        "id": "safety-hazard",
+        "label": "4. Example of identifying a safety hazard (STAR)",
+        "ask": [
+          "Tell me about a time you identified a safety hazard on site. What did you do?"
+        ]
+      },
+      {
+        "id": "whs",
+        "label": "4. Familiar with WHS obligations for the role",
+        "ask": [
+          "Are you familiar with WHS obligations for your role?",
+          "Are you comfortable with drug and alcohol testing if the site requires it?"
+        ]
+      },
+      {
+        "id": "attraction",
+        "label": "5. What attracted them to the role and client",
+        "ask": [
+          "What attracted you to this role and our client?"
+        ]
+      },
+      {
+        "id": "environment",
+        "label": "5. Ideal work environment and how they like to be managed",
+        "ask": [
+          "What does an ideal work environment look like to you?",
+          "How do you like to be managed?"
+        ]
+      },
+      {
+        "id": "availability",
+        "label": "6. Availability to start",
+        "ask": [
+          "What's your availability to start?"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "6. Limits on hours, shifts, overtime or travel",
+        "ask": [
+          "Are there any limitations on hours, overtime or travel?",
+          "Are you open to early starts, night shift or weekend work?",
+          "Are you after permanent, contract or casual work?"
+        ]
+      },
+      {
+        "id": "transport",
+        "label": "6. Driver's licence and transport to site",
+        "ask": [
+          "Do you have a current driver's licence and your own car?",
+          "How would you get to [suburb or site]?"
+        ]
+      },
+      {
+        "id": "pay",
+        "label": "6. Pay or salary expectations (plus super)",
+        "ask": [
+          "What are your pay or salary expectations?",
+          "Is that plus super, or including super?",
+          "For casual work, what hourly rate are you after?"
+        ]
+      },
+      {
+        "id": "work-rights",
+        "label": "Work rights, checks and compliance documents confirmed",
+        "ask": [
+          "Can you confirm your work rights in Australia? Are you an Australian or New Zealand citizen, a permanent resident, or on a visa?",
+          "If you're on a visa, which subclass is it, and does it have any work conditions or an expiry date?",
+          "Are you happy to do a National Police Check if the client needs one?",
+          "Can you send through your licences and tickets so we have copies on file?"
+        ]
+      },
+      {
+        "id": "candidate-questions",
+        "label": "7. Candidate's questions about the role or company",
+        "ask": [
+          "Do you have any questions about the role or company?"
+        ]
+      },
+      {
+        "id": "next-steps",
+        "label": "7. Next steps explained",
+        "ask": [
+          "Thanks for your time. I'll review everything and get back to you once I've spoken to the client."
+        ]
+      }
+    ],
+    "objections": [
+      {
+        "trigger": "Vague or 'we' answers to a behavioural question",
+        "response": "Use STAR: 'What was your part specifically? What did you do, and what was the result?'"
+      },
+      {
+        "trigger": "No example comes to mind",
+        "response": "Give them a moment, then narrow it: 'It could be from any job, even a small one. Think of the last busy week.'"
+      },
+      {
+        "trigger": "Won't give pay expectations",
+        "response": "Share the role's range and ask if it works for them."
+      },
+      {
+        "trigger": "Unsure about their work rights or visa conditions",
+        "response": "Ask for the visa subclass and expiry, then check the conditions on VEVO before submitting."
+      },
+      {
+        "trigger": "Candidate volunteers personal information (age, family, health, religion)",
+        "response": "Don't follow it up or note it. Steer back: 'Thanks. Let's focus on the role itself.'"
+      }
+    ],
+    "redFlags": [
+      "Behavioural answers with no clear action or result",
+      "Negative or vague reasons for leaving",
+      "No current safety tickets for a site or labour hire role",
+      "Unclear or limited work rights, or a visa expiring soon",
+      "Tickets or licences out of date",
+      "Questions about age, family or carer status, pregnancy, health, religion or similar (possible discrimination)",
+      "Limits on hours or travel that don't fit the role",
+      "Pay expectations well outside the role's range"
+    ],
+    "criteria": [
+      "Opening and rapport",
+      "Background and reason for leaving",
+      "Behavioural depth (STAR examples)",
+      "Role-specific skills",
+      "Safety and compliance",
+      "Motivation and culture fit",
+      "Logistics (availability, hours, pay, work rights)",
+      "Closing and next steps"
+    ],
+    "tips": [
+      "Use STAR (Situation, Task, Action, Result) for behavioural questions. If they skip the result, ask for it.",
+      "Ask at least one behavioural and one technical question relevant to the position.",
+      "Cover section 4 (safety and compliance) for every labour hire or on-hire role.",
+      "Always confirm work rights (check visa conditions on VEVO) and compliance documents before submission.",
+      "Only ask about what the role genuinely requires. Never ask about age, family or carer plans, pregnancy, health, religion or similar.",
+      "Document answers in Bullhorn, or paste the Bullhorn note from the scorecard."
+    ],
+    "report": {
+      "title": "Interview notes",
+      "fields": [
+        "Recent work history and what they enjoyed most",
+        "Primary responsibilities in current or last role",
+        "Reason for leaving",
+        "Proudest achievement (Situation, Task, Action, Result)",
+        "Tight deadline example (Situation, Task, Action, Result)",
+        "Problem-solving example (Situation, Task, Action, Result)",
+        "Technical skills, tools, systems and certifications",
+        "Tickets and licences (White Card, high risk work licences, first aid)",
+        "Safety hazard example",
+        "WHS awareness",
+        "What attracted them to the role and client",
+        "Ideal work environment and how they like to be managed",
+        "Availability to start",
+        "Limits on hours, overtime or travel",
+        "Pay or salary expectations (plus or including super)",
+        "Driver's licence and transport",
+        "Work rights (citizen, PR or visa subclass and conditions) and checks",
+        "Candidate's questions",
+        "Next steps agreed"
+      ],
+      "instructions": "For STAR examples, note any missing part (for example 'No result given')."
+    }
+  },
+  {
+    "id": "candidate-screen",
+    "name": "Candidate screen",
+    "talkTarget": 0.3,
+    "goal": "Understand what's really driving the candidate, qualify them fully (package, notice, competition, right to work) and leave with their trust and clear consent on next steps.",
+    "checklist": [
+      {
+        "id": "agenda",
+        "label": "Set the agenda and time for the call",
+        "ask": [
+          "I've got about 20 minutes. I'd love to hear about you first, then I'll share what we're working on. Sound good?"
+        ]
+      },
+      {
+        "id": "motivation",
+        "label": "Why they're looking now (push and pull)",
+        "ask": [
+          "What's prompted you to start looking now?",
+          "If you could change one thing about your current role, what would it be?",
+          "What would make you stay where you are?"
+        ]
+      },
+      {
+        "id": "current-role",
+        "label": "Current role, team, reporting line and achievements",
+        "ask": [
+          "Walk me through a typical week.",
+          "Who do you report to, and how big is the team?",
+          "What are you most proud of in the last 12 months? Any numbers on that?"
+        ]
+      },
+      {
+        "id": "career-goals",
+        "label": "Where they want to be in 2 to 3 years",
+        "ask": [
+          "What does the next step look like for you, and where does that lead in 2 to 3 years?"
+        ]
+      },
+      {
+        "id": "package",
+        "label": "Current package and expectations (base plus super, bonus, extras)",
+        "ask": [
+          "What's your current package, base plus super?",
+          "Any bonus, car allowance, salary packaging or other benefits?",
+          "What would the package need to be for you to make a move? Is that plus super?",
+          "For contract or casual roles: what hourly or daily rate, plus super?"
+        ]
+      },
+      {
+        "id": "notice",
+        "label": "Notice period, leave planned and availability to interview",
+        "ask": [
+          "What's your notice period?",
+          "Any leave booked, like school holidays or Christmas, that we should plan around?",
+          "When are you free for interviews in the next 2 weeks?"
+        ]
+      },
+      {
+        "id": "competition",
+        "label": "Other interviews, offers or applications in play",
+        "ask": [
+          "Where else are you at with other conversations?",
+          "Have you applied anywhere directly, so we don't double up?"
+        ]
+      },
+      {
+        "id": "counter-offer",
+        "label": "Counter-offer risk tested",
+        "ask": [
+          "If you resign and your manager offers you more money to stay, what would you do?"
+        ]
+      },
+      {
+        "id": "location",
+        "label": "Location, commute, transport and hybrid preferences",
+        "ask": [
+          "Which suburbs or areas work for you, and how many days in the office suits you?",
+          "Do you drive or use public transport? Do you have a current licence?"
+        ]
+      },
+      {
+        "id": "work-type",
+        "label": "Permanent, contract or casual preference",
+        "ask": [
+          "Are you after permanent, contract or casual?",
+          "If contract, do you work through your own ABN or as a PAYG employee?"
+        ]
+      },
+      {
+        "id": "right-to-work",
+        "label": "Work rights confirmed (and checks the role needs)",
+        "ask": [
+          "Are you an Australian or New Zealand citizen, a permanent resident, or on a visa?",
+          "If on a visa: which subclass, when does it expire, and are there any work conditions?",
+          "Would you be comfortable with a police check or Working With Children Check if the role needs one?"
+        ]
+      },
+      {
+        "id": "deal-breakers",
+        "label": "Must-haves and deal-breakers",
+        "ask": [
+          "What's a must-have in your next role, and what's an absolute no?"
+        ]
+      },
+      {
+        "id": "next-steps",
+        "label": "Consent to submit and clear next steps agreed",
+        "ask": [
+          "Am I OK to put your CV forward for this role? I'll never send it anywhere without checking with you first.",
+          "I'll call you by Thursday with feedback. What's the best time?"
+        ]
+      }
+    ],
+    "objections": [
+      {
+        "trigger": "Just send me the job description",
+        "response": "Happy to. So I send you the right ones, can I ask 3 quick questions about what you're after?"
+      },
+      {
+        "trigger": "What's the salary? (before you've qualified them)",
+        "response": "Give the range, then ask what they're on now and what they'd need to move."
+      },
+      {
+        "trigger": "I'm not really looking",
+        "response": "That's when the best moves happen. What would a role need to have for you to take a call?"
+      },
+      {
+        "trigger": "I've already applied there directly",
+        "response": "Thanks for telling me. I won't submit you there. Is there anywhere else you've applied or been approached?"
+      },
+      {
+        "trigger": "I'd rather not share my salary",
+        "response": "No problem. Is it fair to say you'd need over $X plus super to move? It just stops me wasting your time."
+      },
+      {
+        "trigger": "Candidate volunteers personal information (age, family, health, religion)",
+        "response": "Don't follow it up or note it. Steer back to the role."
+      }
+    ],
+    "redFlags": [
+      "Vague or only money-driven reasons for leaving",
+      "Expectation well above the market or the role's range",
+      "Close to an offer elsewhere with no timeline shared",
+      "Reluctant to give referees or explain gaps",
+      "Says yes to everything without asking questions back",
+      "Visa expiring soon or work conditions that don't fit the role",
+      "Questions about age, family or carer status, pregnancy, health, religion or similar (possible discrimination)"
+    ],
+    "criteria": [
+      "Rapport and agenda setting",
+      "Uncovering real motivation (push and pull)",
+      "Qualification depth (package, notice, right to work)",
+      "Competition and counter-offer control",
+      "Active listening and follow-up questions",
+      "Closing with consent and clear next steps"
+    ],
+    "tips": [
+      "Ask 'what else?' at least twice when they talk about motivation. The second answer is usually the real one.",
+      "Always get the package as base plus super, and check whether their number is plus or including super.",
+      "Only ask about what the role genuinely requires. Never ask about age, family or carer plans, pregnancy, health, religion or similar.",
+      "Summarise back what they told you before you pitch anything.",
+      "Never submit a CV without explicit consent for that specific role."
+    ]
+  },
+  {
+    "id": "client-bd",
+    "name": "Client BD call",
+    "talkTarget": 0.35,
+    "goal": "Earn the right to a conversation, uncover real hiring pain and its cost to the business, and book a committed next step (meeting, brief or role) with a date.",
+    "checklist": [
+      {
+        "id": "reason",
+        "label": "Relevant reason for calling, given in the first 20 seconds",
+        "ask": [
+          "I'm calling because we've just placed a [role] with [similar company] and I'm speaking with a few strong [role] people at the moment."
+        ]
+      },
+      {
+        "id": "permission",
+        "label": "Permission to continue earned",
+        "ask": [
+          "Have I caught you at a bad time, or have you got 2 minutes?"
+        ]
+      },
+      {
+        "id": "current-hiring",
+        "label": "Current or upcoming hiring needs",
+        "ask": [
+          "What does hiring look like for your team over the next 6 months?",
+          "Any projects, contracts or growth coming up that will need people?",
+          "Has headcount for the new financial year been signed off yet?",
+          "Will you need any extra hands before the Christmas shutdown or after the new year?"
+        ]
+      },
+      {
+        "id": "current-approach",
+        "label": "How they hire today (internal TA, agencies, preferred supplier list or panel)",
+        "ask": [
+          "How do you usually find people for roles like this?",
+          "Who are you working with at the moment, and how's that going?",
+          "Do you have a preferred supplier list or a government panel? When does it next open?",
+          "Do you use permanent, contract or labour hire, or a mix?"
+        ]
+      },
+      {
+        "id": "pain",
+        "label": "Pain with current hiring uncovered",
+        "ask": [
+          "What's been the hardest role to fill in the last year?",
+          "What happened the last time a hire didn't work out?"
+        ]
+      },
+      {
+        "id": "impact",
+        "label": "Impact or cost of that pain quantified",
+        "ask": [
+          "What does it cost the team when that seat sits empty for 3 months?",
+          "Who's picking up that workload right now?"
+        ]
+      },
+      {
+        "id": "decision",
+        "label": "Decision-makers and hiring process identified",
+        "ask": [
+          "Besides you, who's involved in deciding to bring an agency on?"
+        ]
+      },
+      {
+        "id": "value",
+        "label": "Fuse value linked to their pain (not a generic pitch)",
+        "ask": [
+          "Based on what you said about [pain], here's how we'd approach it differently..."
+        ]
+      },
+      {
+        "id": "next-step",
+        "label": "Committed next step booked with a date and time",
+        "ask": [
+          "Can we lock in 20 minutes next Tuesday or Wednesday to go through what you need?"
+        ]
+      }
+    ],
+    "objections": [
+      {
+        "trigger": "We don't use agencies",
+        "response": "Makes sense. When a role is hard to fill internally, what happens? Is there ever a role where you'd make an exception?"
+      },
+      {
+        "trigger": "We're on a preferred supplier list / PSA / government panel",
+        "response": "Who's on it, and how are they performing? When does it get reviewed or the panel reopen? Can we be the backup for a hard-to-fill role?"
+      },
+      {
+        "trigger": "Budgets are frozen until the new financial year",
+        "response": "Makes sense. When does planning for next financial year start? Can we book a catch-up for then?"
+      },
+      {
+        "trigger": "Just send me your terms",
+        "response": "I can. So I send something relevant, what roles would you most likely use us for?"
+      },
+      {
+        "trigger": "We're not hiring right now",
+        "response": "Good to know. When do you plan headcount for next year? What would trigger a new hire?"
+      },
+      {
+        "trigger": "Your fees are too high",
+        "response": "Compared to what? What's an empty seat or a bad hire costing you? Focus on value, then talk about terms."
+      },
+      {
+        "trigger": "I'm busy",
+        "response": "No problem. When's a better 10 minutes this week? Book it there and then."
+      }
+    ],
+    "redFlags": [
+      "Pitching Fuse before asking any questions",
+      "Accepting 'send me an email' as the next step",
+      "Not finding out who else is involved in the decision",
+      "Talking fees before value",
+      "Missing the financial year or panel timing that drives when they can buy"
+    ],
+    "criteria": [
+      "Opening and earning attention",
+      "Discovery questioning",
+      "Uncovering pain and its impact",
+      "Tailoring Fuse value to their situation",
+      "Objection handling",
+      "Securing a committed next step"
+    ],
+    "tips": [
+      "Lead with a relevant reason, like a recent placement, a candidate or a market insight. Never 'just checking in'.",
+      "Answer objections with a question, not a rebuttal.",
+      "A next step only counts if it has a date and time in their diary.",
+      "Stay in Fuse's sectors: insurance, financial services, manufacturing and operations, infrastructure, renewable energy, technology."
+    ]
+  },
+  {
+    "id": "job-brief",
+    "name": "Job brief intake",
+    "talkTarget": 0.3,
+    "goal": "Take a complete brief, challenge unrealistic requirements, agree terms and lock in the process (interview slots and feedback times) so the role can be filled fast.",
+    "checklist": [
+      {
+        "id": "why-open",
+        "label": "Why the role is open (new or replacement, and why)",
+        "ask": [
+          "Is this a new role or a replacement? What happened with the last person?"
+        ]
+      },
+      {
+        "id": "team",
+        "label": "Team, reporting line and culture",
+        "ask": [
+          "Who will they report to, and what's the team like?",
+          "What sort of person does well in your team, and who doesn't?"
+        ]
+      },
+      {
+        "id": "day-to-day",
+        "label": "What the role actually does day to day",
+        "ask": [
+          "Talk me through what this person will be doing in a typical week."
+        ]
+      },
+      {
+        "id": "must-haves",
+        "label": "3 must-haves separated from nice-to-haves",
+        "ask": [
+          "If you could only have 3 things on this list, which 3?",
+          "If you saw two CVs side by side, what would make you pick one?"
+        ]
+      },
+      {
+        "id": "success",
+        "label": "What success looks like at 6 and 12 months",
+        "ask": [
+          "In 12 months, what will this person have achieved for you to say it was a great hire?"
+        ]
+      },
+      {
+        "id": "target-profile",
+        "label": "Ideal background (target companies, titles, sectors)",
+        "ask": [
+          "Where would your ideal candidate be working now?",
+          "Any companies you'd love to hire from, or not?"
+        ]
+      },
+      {
+        "id": "package",
+        "label": "Package confirmed (base plus super, bonus, benefits, flexibility)",
+        "ask": [
+          "What's the budget, base plus super?",
+          "Is there any flex for the right person?",
+          "What's on offer for hybrid or flexibility?",
+          "Is it covered by an award or enterprise agreement? Any shift, penalty or overtime rates?",
+          "For contract or casual: what's the hourly or daily rate, plus super? PAYG or ABN?"
+        ]
+      },
+      {
+        "id": "employment-type",
+        "label": "Employment type (permanent, fixed term, contract, casual or labour hire)",
+        "ask": [
+          "Is this permanent, fixed term, contract or casual?",
+          "If contract, how long, and is there a chance of extension or going permanent?"
+        ]
+      },
+      {
+        "id": "checks",
+        "label": "Checks and requirements (work rights, police check, WWCC, medical, tickets, licence)",
+        "ask": [
+          "Will you need a police check, a Working With Children Check, or a pre-employment medical or drug and alcohol test?",
+          "Any tickets, licences or a driver's licence required?",
+          "Are you open to candidates on a visa, or does it need to be citizens or permanent residents?",
+          "Does the role need a security clearance?"
+        ]
+      },
+      {
+        "id": "selling-points",
+        "label": "Why someone would join (selling points)",
+        "ask": [
+          "Why would a good person leave a secure job to join you?",
+          "Why did you join?"
+        ]
+      },
+      {
+        "id": "process",
+        "label": "Interview stages, who's involved and any testing",
+        "ask": [
+          "How many stages, who's involved in each, and is there any testing or presentation?"
+        ]
+      },
+      {
+        "id": "timeline",
+        "label": "Urgency and start date",
+        "ask": [
+          "When do you need someone started, and what happens if it takes longer?",
+          "Most good people have 4 weeks' notice. Does that start date allow for it?",
+          "Any Christmas shutdown or school holiday gaps we need to plan around?"
+        ]
+      },
+      {
+        "id": "competition",
+        "label": "Other agencies, ads, internal candidates and how long it's been open",
+        "ask": [
+          "Who else is working on this? Is it advertised? How long has it been open?",
+          "Have you seen anyone you liked? What was missing?"
+        ]
+      },
+      {
+        "id": "terms",
+        "label": "Fee and terms agreed (and exclusivity discussed)",
+        "ask": [
+          "Are you happy for us to work on our standard terms?",
+          "If we work on it exclusively for 2 weeks, we'll commit to a shortlist by [date]. How does that sound?"
+        ]
+      },
+      {
+        "id": "interview-slots",
+        "label": "Interview slots locked in and feedback time agreed",
+        "ask": [
+          "Can we lock in interview times now for [dates], so good candidates don't get snapped up?",
+          "Can we agree feedback within 24 to 48 hours of each interview?"
+        ]
+      }
+    ],
+    "objections": [
+      {
+        "trigger": "I'll know it when I see it",
+        "response": "Let's make it easier. Who's the best person you've worked with in a role like this, and what made them great?"
+      },
+      {
+        "trigger": "We're giving it to several agencies",
+        "response": "Understood. How's that worked before? If we get it exclusively for 2 weeks, here's what we'll commit to."
+      },
+      {
+        "trigger": "Can you reduce your fee?",
+        "response": "What's driving that? Talk value and speed first. Trade, don't give: a lower fee for exclusivity or multiple roles."
+      },
+      {
+        "trigger": "The salary is fixed (and below market)",
+        "response": "Share real market data. Give the choice: adjust the range, adjust the must-haves, or expect a longer search."
+      },
+      {
+        "trigger": "They want someone 'young and energetic' or a 'cultural fit' that sounds like a personal trait",
+        "response": "Reframe to the actual requirement: 'What would they need to be able to do?' Avoid anything that could be age or other discrimination."
+      },
+      {
+        "trigger": "We'll get back to you with interview times",
+        "response": "Good people move fast. Can we pencil 2 slots now and adjust if needed?"
+      }
+    ],
+    "redFlags": [
+      "Role open for months, or with several other agencies",
+      "Hiring manager can't say what success looks like",
+      "Salary well below market for the must-haves",
+      "No interview times or feedback commitment",
+      "Decision-maker not on the call or not identified",
+      "Requirements that could be discriminatory (age, gender, family status and similar)",
+      "Pay below the relevant award"
+    ],
+    "criteria": [
+      "Depth of role understanding",
+      "Challenging unrealistic requirements",
+      "Uncovering selling points",
+      "Process and timeline control",
+      "Commercial terms",
+      "Commitment (exclusivity, interview slots, feedback)"
+    ],
+    "tips": [
+      "Lock interview slots on the call. It doubles as a test of how serious they are.",
+      "Get the selling points. You'll need them to attract passive candidates.",
+      "Read the brief back at the end and get a yes."
+    ]
+  },
+  {
+    "id": "offer-close",
+    "name": "Offer and close",
+    "talkTarget": 0.4,
+    "goal": "Present or pre-close an offer and surface any risk of counter-offer or drop-out.",
+    "checklist": [
+      {
+        "id": "temperature",
+        "label": "Candidate's current temperature on the role",
+        "ask": [
+          "Out of 10, how keen are you on this role right now? What would make it a 10?"
+        ]
+      },
+      {
+        "id": "package-check",
+        "label": "Package re-confirmed against expectations (plus super)",
+        "ask": [
+          "If the offer came in at $X plus super, would you accept?"
+        ]
+      },
+      {
+        "id": "counter-offer",
+        "label": "Counter-offer risk discussed",
+        "ask": [
+          "What will you say if they offer you more to stay?"
+        ]
+      },
+      {
+        "id": "resignation",
+        "label": "Resignation plan, notice and start date",
+        "ask": [
+          "When will you resign, and how do you think your manager will react?",
+          "Is your notice 4 weeks? Any leave to be paid out or taken first?"
+        ]
+      },
+      {
+        "id": "onboarding",
+        "label": "Onboarding paperwork explained (contract, TFN declaration, super choice, checks)",
+        "ask": [
+          "Once you sign, you'll get your contract plus a TFN declaration and super choice form to complete. Any questions about those?",
+          "We'll also need [police check, tickets, visa details] before day one."
+        ]
+      },
+      {
+        "id": "concerns",
+        "label": "Remaining concerns surfaced",
+        "ask": [
+          "Is there anything that's worrying you, even slightly?"
+        ]
+      },
+      {
+        "id": "verbal",
+        "label": "Verbal acceptance or clear decision date",
+        "ask": [
+          "Are you happy for me to tell them it's a yes?"
+        ]
+      }
+    ],
+    "objections": [
+      {
+        "trigger": "I need to think about it",
+        "response": "Of course. What specifically do you need to think through? Let's talk it through now."
+      }
+    ],
+    "redFlags": [
+      "Hesitation on start date",
+      "Mentions talking to their current manager first",
+      "New concerns appearing late"
+    ],
+    "criteria": [
+      "Surfacing concerns",
+      "Counter-offer preparation",
+      "Control of timeline",
+      "Confidence and clarity",
+      "Getting commitment"
+    ],
+    "tips": [
+      "Remind them why they started looking in the first place."
+    ]
+  },
+  {
+    "id": "reference-check",
+    "name": "Reference check",
+    "talkTarget": 0.3,
+    "goal": "Complete the Fuse Candidate Reference Report: get the referee's consent, verify the details, cover every survey question with specific examples, get all 6 ratings, and finish by asking about their own recruitment needs.",
+    "checklist": [
+      {
+        "id": "consent",
+        "label": "Referee consent read and agreed",
+        "ask": [
+          "Before we start the reference process, are you comfortable that information that you provide will be used for recruitment purposes and will be passed to potential employers and if requested to the candidate. Are you happy to continue?"
+        ]
+      },
+      {
+        "id": "details",
+        "label": "Details confirmed (company, job titles, employment dates)",
+        "ask": [
+          "I have that [candidate] worked at [company] as [job title] from [dates]. Are those details correct?",
+          "And what's your current job title?"
+        ]
+      },
+      {
+        "id": "relationship",
+        "label": "Professional relationship and reporting line",
+        "ask": [
+          "Can you describe the professional relationship with the candidate and if they reported to you?"
+        ]
+      },
+      {
+        "id": "functions",
+        "label": "Key functions of the candidate's role",
+        "ask": [
+          "Please describe the key functions of the candidate's role."
+        ]
+      },
+      {
+        "id": "excel",
+        "label": "Areas the candidate excelled in",
+        "ask": [
+          "What areas did the candidate excel in?",
+          "Can you give me an example?"
+        ]
+      },
+      {
+        "id": "condition",
+        "label": "Anything that affected their ability to do the role's core requirements",
+        "ask": [
+          "Was there anything that affected the candidate's ability to carry out the core requirements of their role?"
+        ]
+      },
+      {
+        "id": "management",
+        "label": "Best way to manage the candidate",
+        "ask": [
+          "What is the best way to manage the candidate? How did they like to be managed?"
+        ]
+      },
+      {
+        "id": "supervised",
+        "label": "Whether they managed or supervised others, and how many",
+        "ask": [
+          "Did the candidate manage or directly supervise others? If so, how many?"
+        ]
+      },
+      {
+        "id": "relationships",
+        "label": "Relationships with colleagues and managers",
+        "ask": [
+          "Can you describe the relationship between the candidate and their colleagues and/or managers?"
+        ]
+      },
+      {
+        "id": "development",
+        "label": "Areas for development or weaknesses",
+        "ask": [
+          "What are the candidate's areas for development or weaknesses?"
+        ]
+      },
+      {
+        "id": "rating-performance",
+        "label": "Rating: overall performance",
+        "ask": [
+          "How would you rate their overall performance: poor, fair, mediocre, good or excellent? Why?"
+        ]
+      },
+      {
+        "id": "rating-quality",
+        "label": "Rating: quality and quantity of work",
+        "ask": [
+          "How would you rate the quality and quantity of their work: poor, fair, mediocre, good or excellent?"
+        ]
+      },
+      {
+        "id": "rating-technical",
+        "label": "Rating: technical ability",
+        "ask": [
+          "And their level of technical ability: poor, fair, mediocre, good or excellent?"
+        ]
+      },
+      {
+        "id": "rating-team",
+        "label": "Rating: getting along with others / team player",
+        "ask": [
+          "How would you rate their ability to get along with others? Are they a team player?"
+        ]
+      },
+      {
+        "id": "rating-safety",
+        "label": "Rating: safety awareness and any site incidents",
+        "ask": [
+          "How would you rate their safety awareness? Were they ever involved in any incidents on site?"
+        ]
+      },
+      {
+        "id": "rating-attendance",
+        "label": "Rating: attendance",
+        "ask": [
+          "And how would you rate their attendance to work?"
+        ]
+      },
+      {
+        "id": "reason-leaving",
+        "label": "Referee's understanding of the reason for leaving",
+        "ask": [
+          "What is your understanding of the candidate's reason for leaving the company?"
+        ]
+      },
+      {
+        "id": "role-fit",
+        "label": "New role described and fit checked",
+        "ask": [
+          "The role they've applied for is [describe role]. Do you think this position will suit the candidate?"
+        ]
+      },
+      {
+        "id": "rehire",
+        "label": "Would they rehire the candidate?",
+        "ask": [
+          "Would you rehire the candidate?"
+        ]
+      },
+      {
+        "id": "further-comments",
+        "label": "Further comments for the client's character profile",
+        "ask": [
+          "Do you have any further comments to assist with building a character profile for our client?"
+        ]
+      },
+      {
+        "id": "bd",
+        "label": "Asked if the referee needs help with recruitment",
+        "ask": [
+          "Lastly, do you require any assistance with recruitment?"
+        ]
+      }
+    ],
+    "objections": [
+      {
+        "trigger": "Company policy only allows us to confirm dates",
+        "response": "Understood. Confirm the dates and title, then ask: 'Off the record, would you rehire them?'"
+      },
+      {
+        "trigger": "Vague or one-word answers",
+        "response": "Ask for an example: 'Can you tell me about a time that showed that?'"
+      },
+      {
+        "trigger": "Referee gives a rating without a reason",
+        "response": "Ask: 'What makes it a [rating] rather than excellent?'"
+      },
+      {
+        "trigger": "Referee is short on time",
+        "response": "Offer to call back at a set time, or prioritise consent, ratings and rehire."
+      }
+    ],
+    "redFlags": [
+      "Hesitation or a qualified answer on rehire",
+      "Dates, job title or reporting line don't match the CV",
+      "Referee wasn't the candidate's direct manager",
+      "Any safety incident, or attendance rated below good",
+      "Reason for leaving differs from what the candidate said",
+      "Consent not given before questions started",
+      "Referee volunteers health, family or other personal details (don't record them)"
+    ],
+    "criteria": [
+      "Consent and verification",
+      "Covering every survey question",
+      "Probing for specific examples",
+      "Getting all 6 ratings with reasons",
+      "Neutral, non-leading questioning",
+      "Recruitment needs (BD) asked"
+    ],
+    "tips": [
+      "Read the consent statement word for word and get a clear yes before any questions.",
+      "For every rating, ask why. The comment matters more than the word.",
+      "Compare the reason for leaving and the dates with what the candidate told you.",
+      "Always finish with 'Do you require any assistance with recruitment?'",
+      "Only record information about the candidate's work. Leave out health, family or other personal details under Australian privacy and anti-discrimination law."
+    ],
+    "report": {
+      "title": "Candidate reference report",
+      "fields": [
+        "Referee name",
+        "Company of referee",
+        "Referee current job title",
+        "Referee relationship to candidate",
+        "Candidate job title when working with referee",
+        "Employment dates",
+        "Consent given (Yes or No)",
+        "Are the above details correct?",
+        "Professional relationship and whether the candidate reported to them",
+        "Key functions of the candidate's role",
+        "Areas the candidate excelled in",
+        "Anything that affected their ability to carry out the role's core requirements",
+        "Best way to manage the candidate",
+        "Did the candidate manage or supervise others? How many?",
+        "Relationship with colleagues and managers",
+        "Areas for development or weaknesses",
+        "Overall performance (rating and comment)",
+        "Quality / quantity of work (rating and comment)",
+        "Technical ability (rating and comment)",
+        "Ability to get along with others / team player (rating and comment)",
+        "Safety awareness and any incidents (rating and comment)",
+        "Attendance (rating and comment)",
+        "Reason for leaving",
+        "Would the potential role suit the candidate?",
+        "Would you rehire the candidate?",
+        "Further comments for the client's character profile",
+        "Does the referee need help with recruitment?"
+      ],
+      "instructions": "Ratings must use one of: Poor, Fair, Mediocre, Good, Excellent, followed by the referee's comment."
+    }
+  }
+]
